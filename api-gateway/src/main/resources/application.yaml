@@ -1,0 +1,45 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: api-gateway
+
+  cloud:
+    gateway:
+
+      routes:
+
+        - id: product-service
+
+          uri: ${GATEWAY_PRODUCT_URI:http://localhost:8081}
+
+          predicates:
+            - Path=/api/products/**
+
+          filters:
+            - name: CircuitBreaker
+
+              args:
+                name: productCB
+                fallbackUri: forward:/fallback/products
+
+        - id: order-service
+
+          uri: ${GATEWAY_ORDER_URI:http://localhost:8082}
+
+          predicates:
+            - Path=/api/orders/**
+
+          filters:
+            - name: CircuitBreaker
+
+              args:
+                name: orderCB
+                fallbackUri: forward:/fallback/orders
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "*"
