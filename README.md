@@ -285,7 +285,7 @@ Reto4/
 https://github.com/IsraQuanDev
 
 ### LinkedIn
-https://linkedin.com
+www.linkedin.com/in/israel-mecillas
 
 ---
 
