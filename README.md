@@ -5,7 +5,7 @@ Plataforma distribuida de comercio electrónico desarrollada bajo arquitectura d
 ---
 
 # 🚀 Arquitectura del Proyecto
-![Arquitectura E-Commerce](arquitectura.png)
+![Arquitectura E-Commerce](arquitectura.PNG)
 
 
 ```text
