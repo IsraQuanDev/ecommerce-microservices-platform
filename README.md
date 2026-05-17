@@ -5,6 +5,8 @@ Plataforma distribuida de comercio electrónico desarrollada bajo arquitectura d
 ---
 
 # 🚀 Arquitectura del Proyecto
+![Arquitectura E-Commerce](arquitectura.png)
+
 
 ```text
 Frontend Vue.js
